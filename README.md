@@ -24,7 +24,6 @@
 * **AI Integration:** [Groq AI](https://groq.com/), [Arcjet](https://arcjet.com/)
 * **Database & State:** [Convex](https://www.convex.dev/)
 * **Maps:** [Leaflet](https://leafletjs.com/)
-* **External APIs:** [Google Places API](https://developers.google.com/places)
 
 ---
 
@@ -35,15 +34,21 @@ Create a `.env.local` file in the root directory and configure the following var
 ```bash
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
 CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_IN_FALLBACK_REDIRECT_URL=/
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_SIGN_UP_FALLBACK_REDIRECT_URL=/
-CONVEX_DEPLOYMENT=
 NEXT_PUBLIC_CONVEX_URL=
+CONVEX_DEPLOYMENT= 
+
+
+NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
+NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
+NEXT_PUBLIC_CLERK_SIGN_IN_FALLBACK_REDIRECT_URL=/
+NEXT_PUBLIC_CLERK_SIGN_UP_FALLBACK_REDIRECT_URL=/
+
+OPENROUTE_API_KEY=
+GROQ_API_KEY=
 ARCJET_KEY=
-GEMINI_API_KEY=
-GOOGLE_PLACE_API_KEY=
+
+
+UNSPLASH_ACCESS_KEY=
 ```
 
 ---
@@ -77,10 +82,7 @@ The app will be available at `http://localhost:3000`.
 
 ---
 
-## 🌐 Deployment
 
-This project is optimized for deployment on **Vercel**.
-Just connect your GitHub repository and add the environment variables in your Vercel dashboard.
 
 
 
@@ -93,12 +95,7 @@ Just connect your GitHub repository and add the environment variables in your Ve
 
 ---
 
-## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome!
-Feel free to open an [issue](https://github.com/diegovilhalva/ai-trip-planner/issues) or submit a pull request.
-
----
 
 ## 📜 License
 
