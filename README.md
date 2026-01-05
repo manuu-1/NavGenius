@@ -2,10 +2,7 @@
 
 **AI Trip Planner** is an intelligent travel planning application that allows users to create personalized itineraries based on their preferences such as **budget, companions, restrictions, and travel goals**. The app leverages **AI** to craft optimized trip plans, making travel planning seamless and efficient.
 
-🔗 **Live Demo:** [ai-trip-planner-tau-brown.vercel.app](https://ai-trip-planner-tau-brown.vercel.app)
-📂 **Repository:** [GitHub](https://github.com/diegovilhalva/ai-trip-planner)
 
----
 
 ## 🚀 Features
 
@@ -24,7 +21,7 @@
 
 * **Frontend:** [Next.js](https://nextjs.org/), [TypeScript](https://www.typescriptlang.org/), [TailwindCSS](https://tailwindcss.com/), [shadcn/ui](https://ui.shadcn.com/)
 * **Authentication:** [Clerk](https://clerk.com/)
-* **AI Integration:** [Google Gemini](https://ai.google/), [Arcjet](https://arcjet.com/)
+* **AI Integration:** [Groq AI](https://groq.com/), [Arcjet](https://arcjet.com/)
 * **Database & State:** [Convex](https://www.convex.dev/)
 * **Maps:** [Leaflet](https://leafletjs.com/)
 * **External APIs:** [Google Places API](https://developers.google.com/places)
