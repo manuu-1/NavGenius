@@ -43,9 +43,20 @@ export default Provider
 
 
 export const useUserDetail = () => {
-    return useContext(UserDetailContext)
-}
+  const context = useContext(UserDetailContext);
+  if (!context) {
+    throw new Error("useUserDetail must be used within UserDetailContext.Provider");
+  }
+  return context;
+};
 
-export const useTripDetail = (): TripContextType | undefined => {
-    return useContext(TripDetailContext)
-}
+
+export const useTripDetail = (): TripContextType => {
+  const context = useContext(TripDetailContext);
+
+  if (!context) {
+    throw new Error("useTripDetail must be used within TripDetailContext.Provider");
+  }
+
+  return context;
+};

@@ -1,6 +1,10 @@
 import { v } from "convex/values";
 import { mutation } from "./_generated/server";
 
+
+
+// If a user does not exist, it creates a new record.
+// If a user already exists, it just returns the existing one.
 export const  CreateNewUser = mutation({
     args:{
         name:v.string(),
@@ -20,9 +24,8 @@ export const  CreateNewUser = mutation({
                 imageUrl:args.imageUrl
             }
 
-            const result =  await ctx.db.insert('UserTable',userData)
-
-            return userData
+const result = await ctx.db.insert("UserTable", userData);
+return { ...userData, _id: result };
         }
         return user[0]
     }

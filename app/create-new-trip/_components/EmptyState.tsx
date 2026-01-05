@@ -1,3 +1,4 @@
+'use client'
 import { suggestions } from '@/app/_components/Hero'
 import React from 'react'
 

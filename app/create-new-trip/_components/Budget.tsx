@@ -1,5 +1,5 @@
 
-
+'use client'
 export const SelectBudgetOptions = [
     {
         id: 1,

@@ -43,6 +43,24 @@ const DummyContent = ({ title, highlights, tip, image }) => {
 
 const data = [
   {
+    category: "India",
+    title: "Golden Triangle – Delhi, Agra & Jaipur",
+    src: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1171&auto=format&fit=crop",
+    content: (
+      <DummyContent
+        title="5-Day Golden Triangle Tour"
+        highlights={[
+          "Day 1: Delhi – Red Fort, Qutub Minar, India Gate",
+          "Day 2: Agra – Taj Mahal & Agra Fort",
+          "Day 3: Fatehpur Sikri stopover",
+          "Day 4-5: Jaipur – Amber Fort, City Palace, Hawa Mahal"
+        ]}
+        tip="Travel early in the morning to Taj Mahal for best light and fewer crowds."
+        image="https://images.unsplash.com/photo-1573398643956-2b9e6ade3456?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      />
+    ),
+  },
+  {
     category: "Paris, France",
     title: "Explore the City of Lights – Eiffel Tower, Louvre & more",
     src: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=2600&auto=format&fit=crop",
@@ -132,23 +150,6 @@ const data = [
       />
     ),
   },
-  {
-    category: "India",
-    title: "Golden Triangle – Delhi, Agra & Jaipur",
-    src: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=1171&auto=format&fit=crop",
-    content: (
-      <DummyContent
-        title="5-Day Golden Triangle Tour"
-        highlights={[
-          "Day 1: Delhi – Red Fort, Qutub Minar, India Gate",
-          "Day 2: Agra – Taj Mahal & Agra Fort",
-          "Day 3: Fatehpur Sikri stopover",
-          "Day 4-5: Jaipur – Amber Fort, City Palace, Hawa Mahal"
-        ]}
-        tip="Travel early in the morning to Taj Mahal for best light and fewer crowds."
-        image="https://images.unsplash.com/photo-1573398643956-2b9e6ade3456?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-      />
-    ),
-  },
+  
 ];
 

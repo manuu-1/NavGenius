@@ -276,23 +276,26 @@ export const BlurImage = ({
   alt,
   ...rest
 }: ImageProps) => {
-  const [isLoading, setLoading] = useState(true);
+  const [isLoading, setIsLoading] = useState(true);
+
   return (
-    <img
+    <Image
+      src={src}
+      alt={alt || "Background of a beautiful view"}
       className={cn(
-        "h-full w-full transition duration-300",
+        "transition duration-300",
         isLoading ? "blur-sm" : "blur-0",
-        className,
+        className
       )}
-      onLoad={() => setLoading(false)}
-      src={src as string}
+      fill={rest.fill} // for cover behavior
       width={width}
       height={height}
-      loading="lazy"
-      decoding="async"
+      onLoad={() => setIsLoading(false)} // ✅ use onLoad now
+      placeholder={typeof src === "string" ? "blur" : undefined}
       blurDataURL={typeof src === "string" ? src : undefined}
-      alt={alt ? alt : "Background of a beautiful view"}
       {...rest}
     />
   );
 };
+
+

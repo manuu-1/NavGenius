@@ -33,7 +33,7 @@ const Itinerary = () => {
             title: `Day ${dayData.day}`,
             content: (
                 <div>
-                    <p>Best Time: {dayData.best_time_to_visit_day}</p>
+                    <p>{dayData.day_plan}</p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
 
                         {dayData.activities.map((activity, idx) => (
@@ -50,10 +50,10 @@ const Itinerary = () => {
             {tripData ? <Timeline data={data} tripData={tripData} />
                 :
                 <div className="relative">
-                    <h2 className="flex gap-2 text-3xl text-white items-center absolute left-5 bottom-8"><ArrowLeft /> Getting to know you to build perfect trip here...</h2>
+                    {/* <h2 className="flex gap-2 text-3xl text-white items-center absolute left-5 bottom-8"><ArrowLeft /> Getting to know you to build perfect trip here...</h2> */}
 
-                    <Image src={'/travel.png'} alt="travel" width={800} height={600}
-                        className="w-full h-[83vh] object-cover rounded-3xl"></Image>
+                    <Image src={'/place-icons/travel.jpg'} alt="travel" width={800} height={600}
+                        className="w-full h-[83vh] object-full rounded-3xl"></Image>
                 </div>
             }
         </div>

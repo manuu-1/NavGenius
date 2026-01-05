@@ -7,9 +7,9 @@ export const aj = arcjet({
     tokenBucket({
       mode: "LIVE", // will block requests. Use "DRY_RUN" to log only
       characteristics: ["userId"], // track requests by a custom user ID
-      refillRate: 5, // refill 5 tokens per interval
+      refillRate: 16, // refill 5 tokens per interval
       interval: 86400, // refill every 10 seconds
-      capacity: 10, // bucket maximum capacity of 10 tokens
+      capacity: 16, // bucket maximum capacity of 10 tokens
     }),
   ],
 });
